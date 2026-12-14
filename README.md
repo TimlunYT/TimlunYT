@@ -1,9 +1,6 @@
-<div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B0E14,55:172033,100:334155&amp;height=220&amp;section=header&amp;text=TIMLUN&amp;fontSize=64&amp;fontColor=F8FAFC&amp;fontFamily=Monocraft&amp;fontAlignY=38&amp;desc=MINECRAFT%20%2F%20%D0%A0%D0%90%D0%97%D0%A0%D0%90%D0%91%D0%9E%D0%A2%D0%9A%D0%90%20%2F%20%D0%A2%D0%92%D0%9E%D0%A0%D0%A7%D0%95%D0%A1%D0%A2%D0%92%D0%9E&amp;descAlignY=59&amp;descSize=15&amp;animation=twinkling"
-    width="100%"
-    alt="Анимированный баннер Timlun"
-  />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:05070B,50:3B0B14,100:9F1239&amp;height=400&amp;section=header&amp;text=TIMLUN&amp;fontSize=64&amp;fontColor=F8FAFC&amp;fontFamily=Monocraft&amp;fontAlignY=43&amp;desc=MINECRAFT%20%2F%20%D0%A0%D0%90%D0%97%D0%A0%D0%90%D0%91%D0%9E%D0%A2%D0%9A%D0%90%20%2F%20%D0%A2%D0%92%D0%9E%D0%A0%D0%A7%D0%95%D0%A1%D0%A2%D0%92%D0%9E&amp;descAlignY=62&amp;descSize=15&amp;animation=twinkling" width="64%" alt="Анимированный баннер Timlun" /><img src="https://giffiles.alphacoders.com/220/220903.gif" width="34%" alt="Анимированный Канэки из Токийского гуля" />
+</p>
   <img
     src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=16&amp;pause=1100&amp;color=94A3B8&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20Minecraft-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%BE%D0%B2;%D0%92%D0%B5%D0%B1-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20%E2%80%94%20%D0%BC%D0%BE%D1%8F%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0;Python-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B%20%D0%B8%20vibe%20coding;%D0%9C%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%2C%20%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D0%B0%20%D0%B8%20%D1%82%D0%B2%D0%BE%D1%80%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE"
     alt="Анимированное описание"
@@ -114,8 +111,3 @@ Python использую для личных проектов в формате
   <sub>© Timlun</sub>
 </div>
 
----
-
-<div align="center">
-  <img src="https://giffiles.alphacoders.com/220/220903.gif" width="100%" alt="Анимированный GIF с Кэном Канэки из аниме Токийский гуль, 640×360" />
-</div>

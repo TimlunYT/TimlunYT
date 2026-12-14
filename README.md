@@ -117,5 +117,5 @@ Python использую для личных проектов в формате
 ---
 
 <div align="center">
-  <img src="https://media1.tenor.com/m/U6QMrOzoJjoAAAAd/tokyo-ghoul-anime.gif" width="100%" alt="Анимированный GIF с Кэном Канэки из аниме Токийский гуль" />
+  <img src="https://giffiles.alphacoders.com/220/220903.gif" width="100%" alt="Анимированный GIF с Кэном Канэки из аниме Токийский гуль, 640×360" />
 </div>

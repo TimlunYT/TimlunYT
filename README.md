@@ -1,3 +1,4 @@
+<div align="center">
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:05070B,50:3B0B14,100:9F1239&amp;height=400&amp;section=header&amp;text=TIMLUN&amp;fontSize=64&amp;fontColor=F8FAFC&amp;fontFamily=Monocraft&amp;fontAlignY=43&amp;desc=MINECRAFT%20%2F%20%D0%A0%D0%90%D0%97%D0%A0%D0%90%D0%91%D0%9E%D0%A2%D0%9A%D0%90%20%2F%20%D0%A2%D0%92%D0%9E%D0%A0%D0%A7%D0%95%D0%A1%D0%A2%D0%92%D0%9E&amp;descAlignY=62&amp;descSize=15&amp;animation=twinkling" width="64%" alt="Анимированный баннер Timlun" /><img src="https://giffiles.alphacoders.com/220/220903.gif" width="34%" alt="Анимированный Канэки из Токийского гуля" />
 </p>

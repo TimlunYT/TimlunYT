@@ -113,3 +113,8 @@ Python использую для личных проектов в формате
   <p><i>«— И в этом идеальном мире ты окажешься единственным злодеем...»</i></p>
   <sub>© Timlun</sub>
 </div>
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:05070B,50:3B0B14,100:9F1239&amp;height=180&amp;section=footer&amp;text=TOKYO%20GHOUL&amp;fontSize=54&amp;fontColor=F8FAFC&amp;fontFamily=Monocraft&amp;fontAlignY=42&amp;desc=ANIME%20%2F%20DARK%20ATMOSPHERE&amp;descAlignY=65&amp;descSize=14&amp;animation=twinkling" width="100%" alt="Анимированный баннер Tokyo Ghoul" />
+</div>

@@ -1,12 +1,20 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="TIMLUN — Minecraft, development, creative projects" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B0E14,55:172033,100:334155&amp;height=220&amp;section=header&amp;text=TIMLUN&amp;fontSize=64&amp;fontColor=F8FAFC&amp;fontFamily=Monocraft&amp;fontAlignY=38&amp;desc=MINECRAFT%20%2F%20DEVELOPMENT%20%2F%20CREATIVE&amp;descAlignY=59&amp;descSize=15&amp;animation=twinkling"
+    width="100%"
+    alt="Animated Timlun profile banner"
+  />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=16&amp;pause=1100&amp;color=94A3B8&amp;center=true&amp;vCenter=true&amp;width=720&amp;lines=Minecraft+server+development;Web+development+as+my+profession;Python+projects+%26+vibe+coding;Music%2C+guitar+%26+creative+projects"
+    alt="Animated introduction"
+  />
   <br />
-  <a href="https://github.com/TimlunYT"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.youtube.com/@Timlun"><img src="https://img.shields.io/badge/YouTube-111827?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
-  <a href="https://www.twitch.tv/timlunyt"><img src="https://img.shields.io/badge/Twitch-111827?style=for-the-badge&logo=twitch&logoColor=9146FF" alt="Twitch" /></a>
-  <a href="https://www.tiktok.com/@timlunyt"><img src="https://img.shields.io/badge/TikTok-111827?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
-  <a href="https://www.donationalerts.com/r/timlun"><img src="https://img.shields.io/badge/DonationAlerts-111827?style=for-the-badge&logo=ko-fi&logoColor=F59E0B" alt="DonationAlerts" /></a>
-  <a href="https://dalink.to/timlun"><img src="https://img.shields.io/badge/All%20Links-111827?style=for-the-badge&logo=linktree&logoColor=white" alt="All links" /></a>
+  <a href="https://github.com/TimlunYT"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.youtube.com/@Timlun"><img src="https://img.shields.io/badge/YouTube-111827?style=for-the-badge&amp;logo=youtube&amp;logoColor=FF0000" alt="YouTube" /></a>
+  <a href="https://www.twitch.tv/timlunyt"><img src="https://img.shields.io/badge/Twitch-111827?style=for-the-badge&amp;logo=twitch&amp;logoColor=9146FF" alt="Twitch" /></a>
+  <a href="https://www.tiktok.com/@timlunyt"><img src="https://img.shields.io/badge/TikTok-111827?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" /></a>
+  <a href="https://www.donationalerts.com/r/timlun"><img src="https://img.shields.io/badge/DonationAlerts-111827?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=F59E0B" alt="DonationAlerts" /></a>
+  <a href="https://dalink.to/timlun"><img src="https://img.shields.io/badge/All%20Links-111827?style=for-the-badge&amp;logo=linktree&amp;logoColor=white" alt="All links" /></a>
   <br />
   <a href="https://telegra.ph/Timlun--rossijskij-kontent-mejker-i-strimer-06-21">Обо мне · Telegraph</a>
 </div>
@@ -74,6 +82,16 @@ Python использую для личных проектов в формате
   <img src="https://img.shields.io/badge/Purpur-172033?style=for-the-badge&logo=minecraft&logoColor=FFFFFF" alt="Purpur" />
   <img src="https://img.shields.io/badge/Java-172033?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
 </p>
+
+## 🎧 Личные интересы
+
+Вне разработки меня тоже хватает на разные вещи:
+
+- 🎵 **Музыка** — особенно Morgenshtern; люблю вслушиваться в треки, разбирать звучание и смыслы.
+- 🎸 **Гитара** — интересуюсь игрой на электрогитаре и музыкой в целом.
+- 🎮 **Игры** — Minecraft, Hollow Knight / Silksong, Cyberpunk 2077 и другие проекты с атмосферой и интересным миром.
+- 🎞️ **Аниме и манга** — Tokyo Ghoul, Horimiya и истории, которые цепляют персонажами.
+- 🎬 **Творчество** — монтаж, игровые эдиты, мемы, видео и стримы.
 
 <h2><img src="assets/currently-in-focus.svg" alt="Currently in focus" width="100%" /></h2>
 

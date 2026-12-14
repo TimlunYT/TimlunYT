@@ -116,6 +116,9 @@ Python использую для личных проектов в формате
 
 ---
 <div align="center">
-  <img src="assets/tokyo-ghoul-footer.svg" width="100%" alt="Анимированный баннер Tokyo Ghoul с Канэки" />
-  <sub>Анимация Канэки: <a href="https://gifdb.com/gif/kaneki-sticker-wu4wbjhocs05ub7h.html">GIFDB</a></sub>
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:05070B,55:3B0B14,100:9F1239&amp;height=220&amp;section=footer&amp;text=TOKYO%20GHOUL&amp;fontSize=58&amp;fontColor=F8FAFC&amp;fontFamily=Monocraft&amp;fontAlignY=42&amp;desc=KEN%20KANEKI%20%2F%20%E6%9D%B1%E4%BA%AC%E5%96%B0%E7%A8%AE&amp;descAlignY=62&amp;descSize=15&amp;animation=twinkling"
+    width="100%"
+    alt="Анимированный баннер Tokyo Ghoul в стиле верхней шапки"
+  />
 </div>

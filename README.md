@@ -112,3 +112,8 @@ Python использую для личных проектов в формате
   <sub>© Timlun</sub>
 </div>
 
+---
+<div align="center">
+  <img src="assets/tokyo-ghoul-footer.svg" width="100%" alt="Анимированный баннер Tokyo Ghoul с Канэки" />
+  <sub>Анимация Канэки: <a href="https://gifdb.com/gif/kaneki-sticker-wu4wbjhocs05ub7h.html">GIFDB</a></sub>
+</div>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1000" height="260" viewBox="0 0 1000 260">
+  <title>Tokyo Ghoul — Kaneki footer banner</title>
+  <desc>Dark red and black waving banner with an animated transparent Kaneki sticker.</desc>
+  <defs>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070B" stop-opacity="0"/>
+      <stop offset="1" stop-color="#05070B" stop-opacity=".42"/>
+    </linearGradient>
+    <filter id="red-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feFlood flood-color="#9F1239" flood-opacity=".65"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <image x="0" y="0" width="1000" height="260"
+         href="https://capsule-render.vercel.app/api?type=waving&amp;color=0:05070B,55:24101A,100:7F1D35&amp;height=260&amp;section=header&amp;text=TOKYO%20GHOUL&amp;fontSize=46&amp;fontColor=F8FAFC&amp;fontFamily=Monocraft&amp;fontAlignY=45&amp;desc=金木%20研%20%2F%20KEN%20KANEKI&amp;descAlignY=64&amp;descSize=14&amp;animation=twinkling"
+         xlink:href="https://capsule-render.vercel.app/api?type=waving&amp;color=0:05070B,55:24101A,100:7F1D35&amp;height=260&amp;section=header&amp;text=TOKYO%20GHOUL&amp;fontSize=46&amp;fontColor=F8FAFC&amp;fontFamily=Monocraft&amp;fontAlignY=45&amp;desc=KEN%20KANEKI&amp;descAlignY=64&amp;descSize=14&amp;animation=twinkling"
+         preserveAspectRatio="none"/>
+  <rect x="0" y="0" width="1000" height="260" fill="url(#shade)"/>
+  <path d="M650 0 L710 0 L585 260 L525 260 Z" fill="#9F1239" opacity=".10"/>
+  <path d="M700 0 L715 0 L600 260 L585 260 Z" fill="#F43F5E" opacity=".18"/>
+
+  <g filter="url(#red-glow)">
+    <image x="735" y="-8" width="260" height="260"
+           href="https://gifdb.com/images/branded/high/kaneki-sticker-wu4wbjhocs05ub7h.gif"
+           xlink:href="https://gifdb.com/images/branded/high/kaneki-sticker-wu4wbjhocs05ub7h.gif"
+           preserveAspectRatio="xMidYMax meet">
+      <animateTransform attributeName="transform" attributeType="XML"
+                        type="translate" values="0 0; 0 -7; 0 0"
+                        dur="3.4s" repeatCount="indefinite"/>
+    </image>
+  </g>
+
+  <a href="https://gifdb.com/gif/kaneki-sticker-wu4wbjhocs05ub7h.html">
+    <text x="982" y="246" text-anchor="end"
+          font-family="monospace" font-size="9"
+          fill="#CBD5E1" opacity=".65">Kaneki sticker · GIFDB</text>
+  </a>
+</svg>
